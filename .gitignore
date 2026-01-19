@@ -1,0 +1,37 @@
+# Laravel core
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/.env
+/.env.backup
+Homestead.yaml
+Homestead.json
+
+# Laravel IDE / editor
+/.idea
+/.vscode
+/.phpstorm.meta.php
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Composer
+composer.lock
+
+# NPM / Yarn
+npm-debug.log
+yarn-error.log
+yarn.lock
+
+# Laravel Mix / assets
+/public/hot
+/public/mix-manifest.json
+/public/css/*.map
+/public/js/*.map
+
+# Logs & cache
+/storage/*.log
+/storage/framework/cache/data/*
+storage/debugbar/*
